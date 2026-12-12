@@ -52,6 +52,52 @@ ul, li, ol {
 li{
   list-style: none;
 }
+
+
+.education-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+    align-items: start;
+}
+
+.row-date {
+    color: #888;
+    font-size: 14px;
+}
+
+.row-content {
+    min-width: 0;
+}
+
+.institution {
+    margin: 0 0 5px;
+    color: #666;
+    font-weight: bold;
+}
+
+.location {
+    margin: 5px 0;
+    color: #888;
+}
+
+.row-content ul {
+    padding-left: 18px;
+}
+
+.row-content li {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .education-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+}
+
 a, img {
   border: 0;
   outline: none;
